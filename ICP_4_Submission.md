@@ -34,6 +34,28 @@ the translate activity is responsible for the process
 # conclusion
 The Translate Android Application has been successfully launched on the device and is functioning as per the requirements
 
-# references:
-w3schools.com
+
+# Bonus
+
+# 1.Differentiate –Linear, Framed, Relative & Constrained layouts
+
+    1)Linear layout view is a typical list view on a page
+    2)Framed layout is like a one page at a time for view
+    3)RelativeLayout is same like a relative class in CSS
+    4)Constrained layout is more of a customizable layout page 
+
+
+
+# 2.Differentiate –implicit and explicit intent
+
+    Explicit intent redirects the application page to a specified page ,where as implicit intent don't  have a specified 
+    path or flow.
+
+# 3.Do the android apps have main() –Justify your answer in either case
+
+  I think that Most of the MVC patterns doesn't follow the rule of executing the main() , there might be some other things 
+  which functions as a replica to the main function.
+
+# References:
+tutorialspoint.com
 source code of translate app
