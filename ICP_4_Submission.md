@@ -57,5 +57,5 @@ The Translate Android Application has been successfully launched on the device a
   which functions as a replica to the main function.
 
 # References:
-tutorialspoint.com
+www.tutorialspoint.com,
 source code of translate app
