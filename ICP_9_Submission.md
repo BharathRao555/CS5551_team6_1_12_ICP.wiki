@@ -6,7 +6,7 @@
 
 # Forgot to mention the DB in Video, So here is the student data captured through UI
 # mongo DB Collection for Students:
-![]()
+![](https://github.com/BharathRao555/CS5551_team6_1_12_ICP/blob/master/ICP_9/documents/mongodb%20students.JPG)
 
 
 # References:
